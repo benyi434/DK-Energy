@@ -6,20 +6,20 @@
 
   (title_block
     (title "DK Energy - Powerbank Solar 18650")
-    (date "2026-11-25")
-    (rev "2.1")
+    (date "2026-12-01")
+    (rev "3.0")
     (company "IPET 250 Dr. Juan Bialet MassE")
     (comment 1 "Proyecto Integrador 7mo Ano Electronica")
     (comment 2 "Benjamin Rincon - Leandro Merense")
     (comment 3 "Arquitectura: Panel -> Schottky -> TP4056 -> 18650 -> MT3608 -> USB-A")
-    (comment 4 "Puerto C con 4 pines THT para detectar enchufe")
+    (comment 4 "Control: PIC16F887 + LCD 16x2 + LM393")
   )
 
   (lib_symbols)
 
   (no_connect (at 30 50))
 
-  (text "DK Energy - Powerbank Solar 18650 v2.1" (at 27.94 28.23 0) (effects (font (size 2 2) bold)))
+  (text "DK Energy - Powerbank Solar 18650 v3.0" (at 27.94 28.23 0) (effects (font (size 2 2) bold)))
   (text "Benjamin Rincon - Leandro Merense" (at 27.94 31.75 0) (effects (font (size 1 1))))
   (text "IPET 250 Dr. Juan Bialet MassE" (at 27.94 34.29 0) (effects (font (size 1 1))))
 
@@ -221,7 +221,7 @@
     (pin "C" (uuid AAAAAAAA-BBBB-BBBB-BBBB-BBBBBBBBBBBB) (number "3"))
   )
 
-  (text "DK Energy - Powerbank Solar 18650 v2.1" (at 27.94 28.23 0) (effects (font (size 2 2) bold)))
+  (text "DK Energy - Powerbank Solar 18650 v3.0" (at 27.94 28.23 0) (effects (font (size 2 2) bold)))
   (text "Benjamin Rincon - Leandro Merense" (at 27.94 31.75 0) (effects (font (size 1 1))))
   (text "IPET 250 Dr. Juan Bialet MassE" (at 27.94 34.29 0) (effects (font (size 1 1))))
 
