@@ -93,7 +93,7 @@
   "title_block": {
     "company": "IPET 250 Dr. Juan Bialet MassE",
     "comment_fields": [
-      "Proyecto Integrador 7mo Año Electronica",
+      "Proyecto Integrador 7mo Ano Electronica",
       "Benjamin Rincon - Leandro Merense",
       "Arquitectura: Panel -> Schottky -> TP4056 -> 18650 -> MT3608 -> USB-A",
       "Control: PIC16F887 + LCD 16x2 + LM393"
@@ -117,7 +117,7 @@
     "last_load_time": "2026-12-01 22:00:00"
   }
 },
-"description": "DK Energy Powerbank Solar 18650 - Proyecto Integrador 7mo Año Electronica",
+"description": "DK Energy Powerbank Solar 18650 - Proyecto Integrador 7mo Ano Electronica",
 "board": {
   "layout": {
     "drawings": [],
